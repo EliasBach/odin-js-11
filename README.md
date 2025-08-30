@@ -1,2 +1,7 @@
-# odin-js-11
-The Odin Project - JS Course Ex11: Test-driven Development
+# The Odin Project - JS Course Exercise 11
+## Test-driven Development
+Description: 
+
+Concepts tested:
+
+Note:
