@@ -1,7 +1,6 @@
 # The Odin Project - JS Course Exercise 11
 ## Test-driven Development
-Description: 
+Description: In this exercise, we write a couple of tests for various functions.
+Then we try to make the tests pass.
 
-Concepts tested:
-
-Note:
+Concepts tested: Test-driven development
