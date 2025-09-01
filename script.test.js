@@ -33,5 +33,16 @@ test('dividing function', () => {
 })
 
 // exercise D: caesar cipher
+test('Caesar Cipher: simple encryption'), () => {
+  expect(caesarCipher('xyz', 3)).toBe('abc')
+}
+
+test('Caesar Cipher: preserves case'), () => {
+  expect(caesarCipher('HeLLo', 3)).toBe('KhOOr')
+}
+
+test('Caesar Cipher: preserves punctuation'), () => {
+  expect(caesarCipher('Hello World!', 3)).toBe('Khoor, Zruog!')
+}
 
 // exercise E: analyse array
