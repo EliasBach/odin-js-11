@@ -59,5 +59,13 @@ function caesarCipher(text, shift) {
 }
 
 // exercise E: analyse array
-export { sum, capitalise, reverseString, calculator, caesarCipher};
+function analyseArray(array) {
+    const average = array.reduce((accu, current) => accu + current, 0) / array.length
+    const min = Math.min(...array)
+    const max = Math.max(...array)
+    const length = array.length
+    return {average, min, max, length}
+}
+
+export { sum, capitalise, reverseString, calculator, caesarCipher, analyseArray};
 export default sum;
