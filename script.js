@@ -29,7 +29,35 @@ const calculator = {
 }
 
 // exercise D: caesar cipher
+function caesarCipher(text, shift) {
+    return text
+    .split('')
+    .map(char => {
+        // Check if character is a letter
+        if (char.match(/[a-zA-Z]/)) {
+            // Determine if uppercase or lowercase
+            const isUpperCase = char === char.toUpperCase();
+            
+            // Convert to uppercase for calculation
+            const upperChar = char.toUpperCase();
+            
+            // Get character code (A=65, B=66, etc.)
+            const charCode = upperChar.charCodeAt(0);
+            
+            // Shift the character (A-Z is 65-90, so subtract 65 to get 0-25)
+            const shiftedCode = ((charCode - 65 + shift) % 26 + 26) % 26 + 65;
+            
+            // Convert back to character
+            const shiftedChar = String.fromCharCode(shiftedCode);
+            
+            // Return in original case
+            return isUpperCase ? shiftedChar : shiftedChar.toLowerCase();
+        }
+        // Return non-letter characters unchanged
+        return char;
+    }).join('');
+}
 
 // exercise E: analyse array
-export { sum, capitalise, reverseString, calculator };
+export { sum, capitalise, reverseString, calculator, caesarCipher};
 export default sum;

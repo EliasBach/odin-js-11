@@ -1,4 +1,4 @@
-import { sum, capitalise, reverseString, calculator } from "./script.js";
+import { sum, capitalise, reverseString, calculator, caesarCipher} from "./script.js";
 
 // tutorial
 test('adds 1 + 2 to equal 3', () => {
@@ -42,7 +42,7 @@ test('Caesar Cipher: preserves case', () => {
 })
 
 test('Caesar Cipher: preserves punctuation', () => {
-  expect(caesarCipher('Hello World!', 3)).toBe('Khoor, Zruog!')
+  expect(caesarCipher('Hello, World!', 3)).toBe('Khoor, Zruog!')
 })
 
 // exercise E: analyse array
